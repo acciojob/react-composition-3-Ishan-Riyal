@@ -1,3 +1,8 @@
+.box {
+  margin-top: 200px;
+  margin-left: 200px;
+}
+
 .tooltip {
   position: relative;
   display: inline-block;
