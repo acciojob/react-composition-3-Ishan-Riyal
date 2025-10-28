@@ -2,16 +2,21 @@ import React, { useState } from "react";
 import "./../styles/App.css";
 
 const Tooltip = ({ text, children }) => {
-  const [isVisible, setIsVisible] = useState(false);
+  const [showTooltip, setShowTooltip] = useState(false);
 
   return (
     <div
       className="tooltip"
-      onMouseEnter={() => setIsVisible(true)}
-      onMouseLeave={() => setIsVisible(false)}
+      onMouseEnter={() => setShowTooltip(true)}
+      onMouseLeave={() => setShowTooltip(false)}
     >
       {children}
-      {isVisible && <span className="tooltiptext">{text}</span>}
+      <span
+        className="tooltiptext"
+        style={{ visibility: showTooltip ? "visible" : "hidden" }}
+      >
+        {text}
+      </span>
     </div>
   );
 };

@@ -4,18 +4,15 @@
 }
 
 .tooltiptext {
-  visibility: visible;
-  width: 160px;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
   background-color: black;
   color: #fff;
   text-align: center;
   border-radius: 6px;
-  padding: 6px;
-  position: absolute;
+  padding: 5px;
+  visibility: hidden;
   z-index: 1;
-  bottom: 125%;
-  left: 50%;
-  transform: translateX(-50%);
-  opacity: 0.8;
-  white-space: nowrap;
 }
